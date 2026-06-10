@@ -18,7 +18,7 @@ from telegram.ext import (
 
 # توکن ربات رو اینجا بذار
 import os
-BOT_TOKEN = os.environ.get("8605201955:AAEKxY2LpuhWcQNbjPzCd4bxUgMrO5F3nTI")
+BOT_TOKEN = os.environ.get("BOT_TOKEN")
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
